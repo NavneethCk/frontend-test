@@ -1,0 +1,47 @@
+nav {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  padding: 1rem;
+  border-bottom: 1px solid #8884;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  color: inherit;
+}
+
+nav a.active {
+  background: #646cff22;
+  color: #646cff;
+  font-weight: 600;
+}
+
+main {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  text-align: left;
+}
+
+.card {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #8884;
+  border-radius: 10px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.ok {
+  color: #16a34a;
+}
+
+.missing {
+  color: #dc2626;
+}
