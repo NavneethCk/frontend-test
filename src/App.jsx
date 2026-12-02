@@ -9,7 +9,7 @@ const buildMode = import.meta.env.MODE
 function Home() {
   return (
     <section>
-      <h1>Hello from Vercel 👋</h1>
+      <h1>Hello from Devlift 👋</h1>
       <p>This is a basic React + Vite app used to learn Vercel deployment.</p>
 
       <div className="card">
