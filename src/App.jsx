@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import './App.css'
 
 // Vite only exposes env vars prefixed with VITE_ to browser code.
@@ -65,6 +66,7 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
+      <SpeedInsights />
     </BrowserRouter>
   )
 }
